@@ -140,20 +140,13 @@ A curated list of the best open-source AI workforce assistants, enterprise workp
 
 ## SaaS / Hosted Platforms
 
-
-
-* [ADP Assist](https://adp.com) - Generative AI companion built into ADP HCM and payroll platforms providing actionable workforce insights, payroll anomaly detection, and HR guidance.
-
-* [Workday Assistant](https://workday.com) - Conversational digital assistant embedded across Workday HCM and Financials enabling employees to request time off, check pay slips, and query HR policies.
-
-* [ServiceNow Virtual Agent (Now Assist)](https://servicenow.com) - Enterprise conversational AI bot and generative AI assistant automating IT, HR, and customer service workflows across Slack, Teams, and web portals.
-
-* [Leena AI](https://leena.ai) - Autonomous conversational AI work assistant specializing in HR service delivery, employee onboarding, policy Q&A, and enterprise ticketing automation.
-
-* [Moveworks](https://moveworks.com) - Enterprise AI copilot that resolves employee IT, HR, finance, and facilities requests autonomously inside Slack and Microsoft Teams.
-
-* [Espressive (Barista)](https://espressive.com) - AI-based virtual support agent automating employee self-service across HR, IT, and payroll with natural-language understanding and personalized workflows.
-
-* [Rezolve.ai](https://rezolve.ai) - GenAI-powered modern employee service desk and conversational agent integrated directly inside Microsoft Teams and Slack for instant IT/HR resolution.
-
-* [Paradox (Olivia)](https://paradox.ai) - Conversational AI recruiting assistant automating candidate screening, high-volume interview scheduling, and onboarding via SMS, WhatsApp, and web chat.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| [ADP Assist](https://adp.com) | Generative AI companion built into ADP HCM and payroll platforms providing actionable workforce insights, payroll anomaly detection, and HR guidance. | $21.9B annual revenue (FY2026); ~$120B–$127B market cap | Requires active ADP HCM subscription (e.g., RUN / Workforce Now); quote-based per employee | No self-serve free tier or public free trial; demo/quote via sales only |
+| [ServiceNow Virtual Agent (Now Assist)](https://servicenow.com) | Enterprise conversational AI bot and generative AI assistant automating IT, HR, and customer service workflows across Slack, Teams, and web portals. | $15.43B TTM revenue (2026) / $13.28B (FY2025); ~$95B–$160B market cap | Quote-based per fulfiller/user license with annual/multi-year commitment | No commercial free tier; free Personal Developer Instance (PDI) for developers/learners; Store app evaluation trials |
+| [Workday Assistant](https://workday.com) | Conversational digital assistant embedded across Workday HCM and Financials enabling employees to request time off, check pay slips, and query HR policies. | $9.55B annual revenue (FY2026); ~$43B–$45B market cap | Quote-based per employee/module enterprise subscription | No free tier or trial for core HCM; 30-day free trial available for Workday Adaptive Planning (sample dashboards) |
+| [Moveworks](https://moveworks.com) | Enterprise AI copilot that resolves employee IT, HR, finance, and facilities requests autonomously inside Slack and Microsoft Teams. | $2.85B acquisition by ServiceNow (Dec 2025); >$100M ARR | ~$15–$45/employee/year (median enterprise contracts ~$130K–$150K+/year) | No self-serve free tier or free trial; sales-led demo and custom PoC only |
+| [Paradox (Olivia)](https://paradox.ai) | Conversational AI recruiting assistant automating candidate screening, high-volume interview scheduling, and onboarding via SMS, WhatsApp, and web chat. | ~$1.0B–$1.1B acquisition by Workday ($1.5B Series C valuation) | Est. ~$1,000/month (~$12,000/year) entry tier; $25K–$60K/year mid-market | No self-serve free tier or free trial; sales demo and scoped pilot only |
+| [Leena AI](https://leena.ai) | Autonomous conversational AI work assistant specializing in HR service delivery, employee onboarding, policy Q&A, and enterprise ticketing automation. | ~$120M Series B valuation ($40.1M funding); >$20M ARR | Quote-based flat per-employee license or platform fee + token/workbench consumption | No self-serve free trial; scheduled demo and enterprise PoC sandbox only |
+| [Espressive (Barista)](https://espressive.com) | AI-based virtual support agent automating employee self-service across HR, IT, and payroll with natural-language understanding and personalized workflows. | ~$12M est. annual revenue ($53M total funding) | Quote-based flat fee scaled by total employee headcount | No self-serve free tier or free trial; sales-led demo only |
+| [Rezolve.ai](https://rezolve.ai) | GenAI-powered modern employee service desk and conversational agent integrated directly inside Microsoft Teams and Slack for instant IT/HR resolution. | Private B2B SaaS (undisclosed revenue/valuation) | Quote-based per-employee/month (typically 2,000+ employee enterprises) | No self-serve free trial; 30-minute scoping call and demo required |
